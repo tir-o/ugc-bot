@@ -1,0 +1,12 @@
+.env
+node_modules/
+out/
+clips/*.zip
+clips/*.mp4
+clips/*.mov
+clips/*.m4v
+clips/*.webm
+frames/
+*.log
+bot.lock
+state.json.tmp

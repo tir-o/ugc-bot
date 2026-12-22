@@ -1,0 +1,15 @@
+{
+  "name": "ugc-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Bot local de videos UGC: clips de ghostfeed + frases de un txt + ffmpeg + Buffer.",
+  "scripts": {
+    "start": "node src/run.js",
+    "once": "node src/run.js --once",
+    "make": "node src/run.js --make",
+    "clips": "node src/setup-clips.js",
+    "status": "node src/run.js --status",
+    "learn": "node src/run.js --learn"
+  }
+}

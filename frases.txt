@@ -1,0 +1,35 @@
+# One phrase per line. Each phrase prints on top of the video.
+# Lines with # are ignored. Edit freely.
+# Hooks for https://phdscout.vercel.app
+# Say clearly what the web does. Keep each line under 40 characters.
+
+Find the PhD supervisor who replies
+A free site to find your supervisor
+Search your topic and see who studies it
+See who published in the last 2 years
+See who has funding right now
+Every professor gets a score from 0 to 100
+Stop emailing 50 professors
+Send 5 good emails, not 50
+Write an email that gets a reply
+Free, no sign-up, 10 countries
+26,905 professors in one place
+Know who to email first
+Check the professor before you write
+No reply? You emailed the wrong one
+A PhD starts with one good email
+Type your topic in your own words
+See their last paper and their funding
+Pick a supervisor who is still active
+A free search for master's students
+Your supervisor is one search away
+Don't guess who to email
+10 countries, one search box
+Find active professors, not ghosts
+The score tells you who to write first
+Write less, get more replies
+A free tool for your PhD search
+Start your PhD with better emails
+One search beats fifty emails
+See the data before you write
+Your future supervisor has a profile

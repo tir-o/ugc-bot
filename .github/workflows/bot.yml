@@ -1,0 +1,78 @@
+name: Bot UGC
+
+# Corre el bot entero en GitHub: monta los vídeos con ffmpeg, los programa
+# en Buffer y aprende de las métricas. Buffer publica solo a su hora.
+on:
+  schedule:
+    # Cada hora, en UTC. El job usa TZ=Europe/Madrid para los huecos.
+    - cron: "0 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Solo un bot a la vez. Si hay uno corriendo, espera al siguiente.
+concurrency:
+  group: ugc-bot
+  cancel-in-progress: false
+
+jobs:
+  bot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      TZ: Europe/Madrid
+      BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+      ORGANIZATION_ID: ${{ secrets.ORGANIZATION_ID }}
+      CHANNEL_SERVICE: ${{ vars.CHANNEL_SERVICE || 'instagram' }}
+      VIDEOS_PER_DAY: ${{ vars.VIDEOS_PER_DAY || '5' }}
+      SLOTS: ${{ vars.SLOTS || '11:00,13:30,16:00,18:30,21:00' }}
+      SECONDS: ${{ vars.SECONDS || '12' }}
+      PUBLISH: ${{ vars.PUBLISH || 'true' }}
+      TEXT_SUFFIX: ${{ vars.TEXT_SUFFIX }}
+      WEB_URL: ${{ vars.WEB_URL || 'https://phdscout.vercel.app' }}
+      CAPTION_WEB: ${{ vars.CAPTION_WEB || 'true' }}
+      KEEP_DAYS: ${{ vars.KEEP_DAYS || '2' }}
+      LEARN: ${{ vars.LEARN || 'true' }}
+      MIN_LEAD_MIN: ${{ vars.MIN_LEAD_MIN || '10' }}
+      CLIPS_URL: ${{ secrets.CLIPS_URL }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Instalar ffmpeg y fuentes
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg unzip
+          sudo apt-get install -y -qq fonts-inter || true
+
+      - name: Bajar clips si faltan
+        run: |
+          if ! find clips -maxdepth 2 -type f \( -name '*.mp4' -o -name '*.mov' -o -name '*.m4v' -o -name '*.webm' \) | grep -q .; then
+            URL="${CLIPS_URL:-https://github.com/${{ github.repository }}/releases/download/clips-v1/ghostfeed.zip}"
+            echo "Descargando clips de $URL"
+            curl -fL --retry 3 -o clips/ghostfeed.zip "$URL"
+            npm run clips
+          fi
+
+      - name: Aprender de las métricas de Buffer
+        continue-on-error: true
+        run: node src/run.js --learn
+
+      - name: Montar y programar en Buffer
+        run: node src/run.js --once
+
+      - name: Guardar state.json en el repo
+        if: always()
+        run: |
+          if [ -n "$(git status --porcelain state.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add state.json
+            git commit -m "chore: state.json [skip ci]"
+            git pull --rebase --autostash || true
+            git push
+          fi

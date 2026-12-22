@@ -1,0 +1,336 @@
+{
+  "usedPhrases": [
+    "Type your topic in your own words",
+    "Send 5 good emails, not 50",
+    "26,905 professors in one place",
+    "A PhD starts with one good email",
+    "Don't guess who to email",
+    "One search beats fifty emails",
+    "The score tells you who to write first"
+  ],
+  "usedClips": [],
+  "day": "2026-12-22",
+  "made": 2,
+  "queue": [],
+  "posts": [
+    {
+      "text": "Type your topic in your own words",
+      "clip": "clips/ugc-video-75edeafb-2da0-4bda-a3d1-5f997780e394.mp4",
+      "file": "out/video-2026-12-21T19-03-51-0.mp4",
+      "madeAt": "2026-12-21T19:06:41.440Z",
+      "attempts": 1,
+      "slot": "21:00",
+      "slotDate": "2026-12-21",
+      "dueAt": "2026-12-21T20:00:00.000Z",
+      "publishedAt": "2026-12-21T19:37:46.517Z",
+      "results": [
+        {
+          "id": "6b29800a09c616b361b3b80c",
+          "service": "instagram"
+        }
+      ],
+      "ok": true,
+      "reward": 0.456
+    },
+    {
+      "text": "Send 5 good emails, not 50",
+      "clip": "clips/ivy-----we-cracked-tiktok-algorithm-------everyone-said-it-was-impossible-to-----2032543756918939648----gia-hot-big-boobs-71e1f4.mp4",
+      "file": "out/video-2026-12-21T19-06-43-0.mp4",
+      "madeAt": "2026-12-21T19:09:11.738Z",
+      "attempts": 1,
+      "slot": "11:00",
+      "slotDate": "2026-12-22",
+      "dueAt": "2026-12-22T10:00:00.000Z",
+      "publishedAt": "2026-12-21T19:37:48.966Z",
+      "results": [
+        {
+          "id": "6b29800c98a1fe2d5a75e9f6",
+          "service": "instagram"
+        }
+      ],
+      "ok": true,
+      "reward": null
+    },
+    {
+      "text": "26,905 professors in one place",
+      "clip": "clips/percotset_bellla.mov",
+      "file": "out/video-2026-12-21T19-44-47-0.mp4",
+      "madeAt": "2026-12-21T19:47:02.878Z",
+      "attempts": 1,
+      "slot": "13:30",
+      "slotDate": "2026-12-22",
+      "dueAt": "2026-12-22T12:30:00.000Z",
+      "publishedAt": "2026-12-21T19:47:10.772Z",
+      "results": [
+        {
+          "id": "6b29823e0daf9d67c7503548",
+          "service": "instagram"
+        }
+      ],
+      "ok": true,
+      "reward": null
+    },
+    {
+      "text": "A PhD starts with one good email",
+      "clip": "clips/ugc-video-b1167e30-8b50-4042-965e-3ee4fb9402dc.mp4",
+      "file": "out/video-2026-12-21T19-47-10-0.mp4",
+      "madeAt": "2026-12-21T19:48:35.873Z",
+      "attempts": 1,
+      "slot": "16:00",
+      "slotDate": "2026-12-22",
+      "dueAt": "2026-12-22T15:00:00.000Z",
+      "publishedAt": "2026-12-21T19:48:42.493Z",
+      "results": [
+        {
+          "id": "6b29829a863ca9cf1ddbe561",
+          "service": "instagram"
+        }
+      ],
+      "ok": true,
+      "reward": null
+    },
+    {
+      "text": "Don't guess who to email",
+      "clip": "clips/ugc-video-20f6e7d9-1d30-4ad0-bff9-c75600aafab5.mp4",
+      "file": "out/video-2026-12-21T19-48-42-0.mp4",
+      "madeAt": "2026-12-21T19:50:53.438Z",
+      "attempts": 1,
+      "slot": "18:30",
+      "slotDate": "2026-12-22",
+      "dueAt": "2026-12-22T17:30:00.000Z",
+      "publishedAt": "2026-12-21T19:51:01.360Z",
+      "results": [
+        {
+          "id": "6b298325d24a61f816c54151",
+          "service": "instagram"
+        }
+      ],
+      "ok": true,
+      "reward": null
+    },
+    {
+      "text": "One search beats fifty emails",
+      "clip": "clips/ugc-video-299d2775-49a7-4ab7-9d33-d68666c31040.mp4",
+      "file": "out/video-2026-12-22T12-30-45-2.mp4",
+      "madeAt": "2026-12-22T12:34:38.302Z",
+      "attempts": 1,
+      "slot": "21:00",
+      "slotDate": "2026-12-22",
+      "dueAt": "2026-12-22T20:00:00.000Z",
+      "publishedAt": "2026-12-22T12:34:40.393Z",
+      "results": [
+        {
+          "id": "6b2a6e6025c10d342eebf08d",
+          "service": "instagram"
+        }
+      ],
+      "ok": true,
+      "reward": null
+    },
+    {
+      "text": "The score tells you who to write first",
+      "clip": "clips/video-by-dayananikoll--c6gyo-molve----ava-96ec99.mp4",
+      "file": "out/video-2026-12-22T12-34-40-0.mp4",
+      "madeAt": "2026-12-22T12:38:31.595Z",
+      "attempts": 1,
+      "slot": "11:00",
+      "slotDate": "2026-12-23",
+      "dueAt": "2026-12-23T10:00:00.000Z",
+      "publishedAt": "2026-12-22T12:38:33.871Z",
+      "results": [
+        {
+          "id": "6b2a6f4925c10d342eec33d1",
+          "service": "instagram"
+        }
+      ],
+      "ok": true,
+      "reward": null
+    }
+  ],
+  "history": [
+    {
+      "at": "2026-12-21T19:06:41.440Z",
+      "text": "Type your topic in your own words",
+      "clip": "clips/ugc-video-75edeafb-2da0-4bda-a3d1-5f997780e394.mp4"
+    },
+    {
+      "at": "2026-12-21T19:09:11.738Z",
+      "text": "Send 5 good emails, not 50",
+      "clip": "clips/ivy-----we-cracked-tiktok-algorithm-------everyone-said-it-was-impossible-to-----2032543756918939648----gia-hot-big-boobs-71e1f4.mp4"
+    },
+    {
+      "at": "2026-12-21T19:47:02.878Z",
+      "text": "26,905 professors in one place",
+      "clip": "clips/percotset_bellla.mov"
+    },
+    {
+      "at": "2026-12-21T19:48:35.873Z",
+      "text": "A PhD starts with one good email",
+      "clip": "clips/ugc-video-b1167e30-8b50-4042-965e-3ee4fb9402dc.mp4"
+    },
+    {
+      "at": "2026-12-21T19:50:53.438Z",
+      "text": "Don't guess who to email",
+      "clip": "clips/ugc-video-20f6e7d9-1d30-4ad0-bff9-c75600aafab5.mp4"
+    },
+    {
+      "at": "2026-12-22T12:34:38.302Z",
+      "text": "One search beats fifty emails",
+      "clip": "clips/ugc-video-299d2775-49a7-4ab7-9d33-d68666c31040.mp4"
+    },
+    {
+      "at": "2026-12-22T12:38:31.595Z",
+      "text": "The score tells you who to write first",
+      "clip": "clips/video-by-dayananikoll--c6gyo-molve----ava-96ec99.mp4"
+    }
+  ],
+  "learn": {
+    "phrase": {
+      "Type your topic in your own words": {
+        "uses": 1,
+        "ok": 1,
+        "fail": 0,
+        "n": 1,
+        "perf": 0.456
+      },
+      "Send 5 good emails, not 50": {
+        "uses": 1,
+        "ok": 1,
+        "fail": 0,
+        "n": 0,
+        "perf": 0
+      },
+      "26,905 professors in one place": {
+        "uses": 1,
+        "ok": 1,
+        "fail": 0,
+        "n": 0,
+        "perf": 0
+      },
+      "A PhD starts with one good email": {
+        "uses": 1,
+        "ok": 1,
+        "fail": 0,
+        "n": 0,
+        "perf": 0
+      },
+      "Don't guess who to email": {
+        "uses": 1,
+        "ok": 1,
+        "fail": 0,
+        "n": 0,
+        "perf": 0
+      },
+      "One search beats fifty emails": {
+        "uses": 1,
+        "ok": 1,
+        "fail": 0,
+        "n": 0,
+        "perf": 0
+      },
+      "The score tells you who to write first": {
+        "uses": 1,
+        "ok": 1,
+        "fail": 0,
+        "n": 0,
+        "perf": 0
+      }
+    },
+    "clip": {
+      "clips/ugc-video-75edeafb-2da0-4bda-a3d1-5f997780e394.mp4": {
+        "uses": 1,
+        "ok": 1,
+        "fail": 0,
+        "n": 1,
+        "perf": 0.456
+      },
+      "clips/ivy-----we-cracked-tiktok-algorithm-------everyone-said-it-was-impossible-to-----2032543756918939648----gia-hot-big-boobs-71e1f4.mp4": {
+        "uses": 1,
+        "ok": 1,
+        "fail": 0,
+        "n": 0,
+        "perf": 0
+      },
+      "clips/percotset_bellla.mov": {
+        "uses": 1,
+        "ok": 1,
+        "fail": 0,
+        "n": 0,
+        "perf": 0
+      },
+      "clips/ugc-video-b1167e30-8b50-4042-965e-3ee4fb9402dc.mp4": {
+        "uses": 1,
+        "ok": 1,
+        "fail": 0,
+        "n": 0,
+        "perf": 0
+      },
+      "clips/ugc-video-20f6e7d9-1d30-4ad0-bff9-c75600aafab5.mp4": {
+        "uses": 1,
+        "ok": 1,
+        "fail": 0,
+        "n": 0,
+        "perf": 0
+      },
+      "clips/asdasdasdasdasdasdasd---gia-c93145.mp4": {
+        "uses": 1,
+        "ok": 0,
+        "fail": 1,
+        "n": 0,
+        "perf": 0
+      },
+      "clips/Seqxf6Yc.mp4": {
+        "uses": 1,
+        "ok": 0,
+        "fail": 1,
+        "n": 0,
+        "perf": 0
+      },
+      "clips/ugc-video-299d2775-49a7-4ab7-9d33-d68666c31040.mp4": {
+        "uses": 1,
+        "ok": 1,
+        "fail": 0,
+        "n": 0,
+        "perf": 0
+      },
+      "clips/video-by-dayananikoll--c6gyo-molve----ava-96ec99.mp4": {
+        "uses": 1,
+        "ok": 1,
+        "fail": 0,
+        "n": 0,
+        "perf": 0
+      }
+    },
+    "channel": {
+      "6af06d0b62b70b94b0bdc8de": {
+        "uses": 7,
+        "ok": 7,
+        "fail": 0,
+        "n": 0,
+        "perf": 0
+      }
+    },
+    "slot": {
+      "21:00": {
+        "uses": 0,
+        "ok": 0,
+        "fail": 0,
+        "n": 1,
+        "perf": 0.456
+      }
+    }
+  },
+  "slots": {
+    "2026-12-22": [
+      "11:00",
+      "13:30",
+      "16:00",
+      "18:30",
+      "21:00"
+    ],
+    "2026-12-23": [
+      "11:00"
+    ]
+  },
+  "learnedAt": "2026-12-22T12:25:00.978Z"
+}
