@@ -50,11 +50,17 @@ jobs:
           sudo apt-get install -y -qq fonts-inter || true
 
       - name: Bajar clips si faltan
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           if ! find clips -maxdepth 2 -type f \( -name '*.mp4' -o -name '*.mov' -o -name '*.m4v' -o -name '*.webm' \) | grep -q .; then
-            URL="${CLIPS_URL:-https://github.com/${{ github.repository }}/releases/download/clips-v1/ghostfeed.zip}"
-            echo "Descargando clips de $URL"
-            curl -fL --retry 3 -o clips/ghostfeed.zip "$URL"
+            if [ -n "$CLIPS_URL" ]; then
+              echo "Descargando clips de CLIPS_URL"
+              curl -fL --retry 3 -o clips/ghostfeed.zip "$CLIPS_URL"
+            else
+              echo "Descargando clips del release clips-v1"
+              gh release download clips-v1 -R "${{ github.repository }}" -p ghostfeed.zip -O clips/ghostfeed.zip --clobber
+            fi
             npm run clips
           fi
 
