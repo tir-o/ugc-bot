@@ -31,6 +31,7 @@ const ONCE = args.has("--once");
 const MAKE_ONLY = args.has("--make");
 const PUBLISH_ONE = args.has("--publish");
 const STATUS = args.has("--status");
+const STATS = args.has("--stats");
 const LEARN_ONLY = args.has("--learn");
 const CLEAN_ONLY = args.has("--clean");
 
@@ -497,6 +498,87 @@ function metric(p, type) {
   return (p.metrics || []).find((m) => m.type === type)?.value ?? 0;
 }
 
+// ---------- visualizaciones y métricas de Buffer ----------
+
+const METRIC_NAMES = [
+  ["views", "vistas"],
+  ["reach", "alcance"],
+  ["impressions", "impresiones"],
+  ["averageTimeWatched", "retención"],
+  ["totalTimeWatched", "tiempo visto"],
+  ["engagementRate", "interacción"],
+  ["reactions", "reacciones"],
+  ["likes", "me gusta"],
+  ["comments", "comentarios"],
+  ["shares", "compartidos"],
+  ["saves", "guardados"],
+  ["clicks", "clics"],
+  ["follows", "seguidores"],
+  ["newFollowers", "seguidores"],
+];
+
+function fmtMetric(type, value) {
+  const n = Number(value);
+  if (!Number.isFinite(n)) return String(value);
+  if (type === "averageTimeWatched") return `${n.toFixed(2)} s`;
+  if (type === "engagementRate") return `${n.toFixed(2)} %`;
+  if (type === "totalTimeWatched") return `${n.toFixed(2)} s`;
+  return Number.isInteger(n) ? String(n) : String(Number(n.toFixed(2)));
+}
+
+async function printStats(org) {
+  const posts = await getPosts(org);
+  const sent = posts.filter((p) => p.status === "sent" || p.sentAt);
+  const planned = posts.filter((p) => p.status !== "sent" && !p.sentAt);
+  const label = (t) => METRIC_NAMES.find(([k]) => k === t)?.[1] || t;
+  const order = METRIC_NAMES.map(([k]) => k);
+  const services = [...new Set([...sent, ...planned].map((p) => p.channelService || "?"))];
+
+  console.log(`Buffer: ${sent.length} publicado(s), ${planned.length} programado(s)\n`);
+  if (!posts.length) return console.log("No hay posts en Buffer.");
+
+  for (const svc of services) {
+    const list = sent
+      .filter((p) => (p.channelService || "?") === svc)
+      .sort((a, b) => Date.parse(a.sentAt || 0) - Date.parse(b.sentAt || 0));
+    console.log(`== ${svc.toUpperCase()} (${list.length} publicado(s)) ==`);
+
+    // Totales de todos los tipos que aparezcan en esta red.
+    const totals = new Map();
+    for (const p of list) for (const m of p.metrics || []) {
+      totals.set(m.type, (totals.get(m.type) || 0) + Number(m.value || 0));
+    }
+    const types = [...totals.keys()].sort((a, b) => order.indexOf(a) - order.indexOf(b));
+
+    for (const p of list) {
+      const texto = (p.text || "").split("\n")[0].slice(0, 42);
+      const own = [...new Set((p.metrics || []).map((m) => m.type))].sort(
+        (a, b) => order.indexOf(a) - order.indexOf(b)
+      );
+      const parts = own.map((t) => `${label(t)}: ${fmtMetric(t, metric(p, t))}`);
+      console.log(`  ${fmtDate(p.sentAt)} «${texto}»${parts.length ? " | " + parts.join(" | ") : " | sin métricas aún"}`);
+    }
+    if (totals.size) {
+      const avg = new Set(["averageTimeWatched", "engagementRate", "totalTimeWatched"]);
+      const parts = types.map((t) => {
+        const value = avg.has(t) ? totals.get(t) / list.length : totals.get(t);
+        return `${label(t)}${avg.has(t) ? " media" : ""}: ${fmtMetric(t, value)}`;
+      });
+      console.log(`  TOTAL: ${parts.join(" | ")}`);
+    }
+
+    const next = planned
+      .filter((p) => (p.channelService || "?") === svc)
+      .sort((a, b) => Date.parse(a.dueAt || 0) - Date.parse(b.dueAt || 0))
+      .slice(0, 8);
+    if (next.length) {
+      console.log("  Programados:");
+      for (const p of next) console.log(`    ${fmtDate(p.dueAt)} «${(p.text || "").split("\n")[0].slice(0, 42)}»`);
+    }
+    console.log("");
+  }
+}
+
 async function printStatus(state, org) {
   console.log(`Día ${state.day || "-"} | montados ${state.made}/${cfg.perDay} | en cola ${state.queue.length}`);
   const hoy = state.slots[today()] || [];
@@ -646,6 +728,12 @@ async function tick({ state, org, chosen }) {
 
 async function main() {
   const state = loadState();
+
+  if (STATS) {
+    const org = cfg.org || (await getAccount()).organizations[0].id;
+    await printStats(org);
+    return;
+  }
 
   if (STATUS) {
     let org = cfg.org;

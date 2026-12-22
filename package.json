@@ -10,6 +10,7 @@
     "make": "node src/run.js --make",
     "clips": "node src/setup-clips.js",
     "status": "node src/run.js --status",
+    "stats": "node src/run.js --stats",
     "learn": "node src/run.js --learn"
   }
 }
