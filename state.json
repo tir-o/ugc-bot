@@ -113,7 +113,7 @@
         }
       ],
       "ok": true,
-      "reward": null
+      "reward": 0
     },
     {
       "text": "One search beats fifty emails",
@@ -132,7 +132,7 @@
         }
       ],
       "ok": true,
-      "reward": null
+      "reward": 0
     },
     {
       "text": "The score tells you who to write first",
@@ -297,14 +297,14 @@
         "uses": 1,
         "ok": 1,
         "fail": 0,
-        "n": 0,
+        "n": 1,
         "perf": 0
       },
       "One search beats fifty emails": {
         "uses": 1,
         "ok": 1,
         "fail": 0,
-        "n": 0,
+        "n": 1,
         "perf": 0
       },
       "The score tells you who to write first": {
@@ -369,7 +369,7 @@
         "uses": 1,
         "ok": 1,
         "fail": 0,
-        "n": 0,
+        "n": 1,
         "perf": 0
       },
       "clips/asdasdasdasdasdasdasd---gia-c93145.mp4": {
@@ -390,7 +390,7 @@
         "uses": 1,
         "ok": 1,
         "fail": 0,
-        "n": 0,
+        "n": 1,
         "perf": 0
       },
       "clips/video-by-dayananikoll--c6gyo-molve----ava-96ec99.mp4": {
@@ -436,8 +436,8 @@
         "uses": 0,
         "ok": 0,
         "fail": 0,
-        "n": 1,
-        "perf": 0.456
+        "n": 2,
+        "perf": 0.31920000000000004
       },
       "11:00": {
         "uses": 0,
@@ -454,6 +454,13 @@
         "perf": 0.335
       },
       "16:00": {
+        "uses": 0,
+        "ok": 0,
+        "fail": 0,
+        "n": 1,
+        "perf": 0
+      },
+      "18:30": {
         "uses": 0,
         "ok": 0,
         "fail": 0,
@@ -477,5 +484,5 @@
       "18:30"
     ]
   },
-  "learnedAt": "2026-12-22T20:06:49.223Z"
+  "learnedAt": "2026-12-23T00:54:32.351Z"
 }
