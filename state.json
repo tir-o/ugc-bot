@@ -170,7 +170,7 @@
         }
       ],
       "ok": true,
-      "reward": null
+      "reward": 0.319
     },
     {
       "text": "Find the PhD supervisor who replies",
@@ -189,7 +189,7 @@
         }
       ],
       "ok": true,
-      "reward": null
+      "reward": 0
     },
     {
       "text": "10 countries, one search box",
@@ -318,14 +318,14 @@
         "uses": 1,
         "ok": 1,
         "fail": 0,
-        "n": 0,
-        "perf": 0
+        "n": 1,
+        "perf": 0.319
       },
       "Find the PhD supervisor who replies": {
         "uses": 1,
         "ok": 1,
         "fail": 0,
-        "n": 0,
+        "n": 1,
         "perf": 0
       },
       "10 countries, one search box": {
@@ -404,14 +404,14 @@
         "uses": 1,
         "ok": 1,
         "fail": 0,
-        "n": 0,
-        "perf": 0
+        "n": 1,
+        "perf": 0.319
       },
       "clips/Timeline 1.mov": {
         "uses": 1,
         "ok": 1,
         "fail": 0,
-        "n": 0,
+        "n": 1,
         "perf": 0
       },
       "clips/timeline-1---gia-hot-big-boobs-230501.mp4": {
@@ -450,14 +450,14 @@
         "uses": 0,
         "ok": 0,
         "fail": 0,
-        "n": 1,
-        "perf": 0.335
+        "n": 2,
+        "perf": 0.3302
       },
       "16:00": {
         "uses": 0,
         "ok": 0,
         "fail": 0,
-        "n": 1,
+        "n": 2,
         "perf": 0
       },
       "18:30": {
@@ -484,5 +484,5 @@
       "18:30"
     ]
   },
-  "learnedAt": "2026-12-23T14:31:25.013Z"
+  "learnedAt": "2026-12-23T20:20:23.636Z"
 }
